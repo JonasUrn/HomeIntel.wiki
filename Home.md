@@ -13,6 +13,10 @@
 
 Our objective is to develop a web application that analyzes real estate listings and returns a fair market price and evaluation score using AI-driven techniques. The system supports links from platforms such as **Aruodas** and **Zillow**, and generates intelligent, data-backed property assessments.
 
+## 🔧 Setup
+
+For installation instructions, environment setup, and detailed dependencies, please refer to the [README.md](../blob/main/README.md) file in the main repository.
+
 ## ✅ Tests
 
 *To be added soon...*
