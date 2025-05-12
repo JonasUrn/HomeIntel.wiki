@@ -19,7 +19,7 @@ For installation instructions, environment setup, and detailed dependencies, ple
 
 ## ✅ Tests
 
-*To be added soon...*
+[Link to the tests](https://github.com/JonasUrn/HomeIntel/blob/main/README.md#-testing-table)
 
 ## 🚀 How to Use the Website
 
